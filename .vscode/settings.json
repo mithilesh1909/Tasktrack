@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd 'd:\\\\SAMPLE PROJECTS\\\\tasktrack\\\\backend' ; node -e \"const \\{ Client \\} = require\\('pg'\\); const client = new Client\\(\\{ host:'localhost', port:5432, user:'postgres', password:'', database:'postgres' \\}\\); client\\.connect\\(\\)\\.then\\(\\(\\)=>client\\.query\\('SELECT 1'\\)\\)\\.then\\(res=>\\{ console\\.log\\('connected', res\\.rows\\); return client\\.end\\(\\); \\}\\)\\.catch\\(err=>\\{ console\\.error\\('connect error', err\\.message\\); process\\.exit\\(1\\); \\}\\);\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
